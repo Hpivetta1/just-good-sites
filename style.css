@@ -1,0 +1,183 @@
+/* Just Good Sites: base styles (mobile first). Larger screens are in responsive.css */
+
+/* 1. Colors, fonts, spacing: change the look of the whole site here */
+:root{
+  --ivory:#F7F3EA; --ivory-2:#EFE9DB; --sand:#E6DAC3; --sage:#A9B79B;
+  --forest:#1F3A2B; --olive:#4A5A34; --charcoal:#232321; --muted:#55524A;
+  --line:rgba(35,35,33,.2);
+  --serif:"Newsreader",Georgia,"Times New Roman",serif;
+  --sans:"Instrument Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --gutter:1.25rem; --max:72rem; --section:4.5rem;
+}
+
+/* 2. Reset and basics */
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ivory);color:var(--charcoal);font-family:var(--sans);font-size:1.0625rem;line-height:1.6}
+img,svg{max-width:100%;display:block}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.1;letter-spacing:-.015em;margin:0}
+h1{font-size:clamp(2.4rem,9vw,4.4rem);letter-spacing:-.025em}
+h2{font-size:clamp(1.9rem,6vw,2.9rem)}
+h3{font-size:1.4rem}
+p{margin:0}
+ul,ol{list-style:none;margin:0;padding:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--olive);outline-offset:3px}
+.section--forest :focus-visible,.site-footer :focus-visible{outline-color:var(--sand)}
+.container{width:100%;max-width:var(--max);margin:0 auto;padding:0 var(--gutter)}
+.skip-link{position:absolute;left:1rem;top:-4rem;background:var(--forest);color:var(--ivory);padding:.6rem 1rem;z-index:50}
+.skip-link:focus{top:1rem}
+
+/* 3. Buttons and links */
+.btn{display:inline-block;font:500 1rem var(--sans);text-decoration:none;text-align:center;padding:.85rem 1.4rem;border:1.5px solid var(--forest);border-radius:2px;cursor:pointer;transition:background .2s,color .2s}
+.btn--primary{background:var(--forest);color:var(--ivory)}
+.btn--primary:hover{background:var(--olive);border-color:var(--olive)}
+.btn--ghost{color:var(--forest)}
+.btn--ghost:hover{background:var(--forest);color:var(--ivory)}
+.btn:active{transform:translateY(1px)}
+.btn-row{display:flex;flex-direction:column;gap:.8rem;margin-top:2rem}
+.text-link{font-weight:500;color:var(--forest);text-decoration:underline;text-underline-offset:.25em;text-decoration-thickness:1.5px}
+.text-link:hover{color:var(--olive)}
+
+/* 4. Header and logo */
+.site-header{border-bottom:1px solid var(--line);position:relative;z-index:20;background:var(--ivory)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;min-height:4.25rem}
+.wordmark{font:600 .8rem var(--sans);letter-spacing:.2em;text-transform:uppercase;text-decoration:none;color:var(--forest);white-space:nowrap}
+.wordmark i{font:italic 400 1.3rem var(--serif);letter-spacing:.04em;margin:0 .1em}
+.menu-toggle{font:500 .95rem var(--sans);background:none;border:1.5px solid var(--forest);color:var(--forest);padding:.5rem .9rem;border-radius:2px;cursor:pointer}
+.site-nav{position:absolute;left:0;right:0;top:100%;background:var(--ivory);border-bottom:1px solid var(--line);padding:1rem var(--gutter) 1.5rem}
+.js .site-nav{display:none}
+.js .site-nav.is-open{display:block}
+.site-nav a:not(.btn){display:block;padding:.8rem 0;font-family:var(--serif);font-size:1.6rem;text-decoration:none;border-bottom:1px solid var(--line)}
+.site-nav a[aria-current]{color:var(--olive);font-style:italic}
+.nav-cta{display:block;margin-top:1.2rem}
+
+/* 5. Hero */
+.hero{padding:3rem 0 var(--section)}
+.hero-grid{display:grid;gap:3rem}
+.lead{font-size:1.2rem;color:var(--muted);margin-top:1.4rem;max-width:34rem}
+.hero-visual{position:relative;padding-bottom:3.5rem}
+.hero-note{position:absolute;left:0;bottom:0;font-size:.85rem;color:var(--muted)}
+
+/* 6. Website previews ("mockups") built from HTML and CSS. Colors come from --m-* set on each .mock */
+.mock{background:var(--m-bg);color:var(--m-ink);border:1px solid var(--line);border-radius:4px;overflow:hidden;font-family:var(--sans);line-height:1.4}
+.mock-bar{display:flex;align-items:center;gap:.35rem;padding:.55rem .75rem;background:rgba(0,0,0,.07);font-size:.7rem}
+.mock-bar span{width:.5rem;height:.5rem;border-radius:50%;background:rgba(0,0,0,.28)}
+.mock-bar em{margin-left:.6rem;font-style:normal;opacity:.75;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mock-body{padding:1rem}
+.m-nav{display:flex;gap:1rem;align-items:center;font-size:.7rem}
+.m-nav b{margin-right:auto;font:500 .95rem var(--serif)}
+.m-hero{display:grid;grid-template-columns:1.15fr .85fr;gap:1rem;align-items:end;margin-top:1.5rem}
+.m-hero h3{font:500 clamp(1.05rem,3.4vw,1.55rem)/1.12 var(--serif);margin-bottom:.6rem}
+.m-hero p{font-size:.72rem;margin-bottom:.8rem;opacity:.85}
+.m-btn{display:inline-block;background:var(--m-accent);color:#fff;font-size:.7rem;padding:.4rem .7rem;border-radius:2px}
+.m-photo{aspect-ratio:4/5;display:grid;place-items:center;text-align:center;padding:.5rem;font-size:.65rem;border:1px dashed rgba(0,0,0,.35);background:repeating-linear-gradient(135deg,rgba(0,0,0,.06) 0 8px,rgba(0,0,0,.02) 8px 16px)}
+.mock--phone{position:absolute;right:0;bottom:0;width:8.75rem;box-shadow:0 8px 24px rgba(31,58,43,.18)}
+.mock--phone .m-hero{grid-template-columns:1fr;margin-top:1rem}
+.mock--phone .m-hero h3{font-size:1rem}
+
+/* 7. Sections */
+.section{padding:var(--section) 0}
+.section--sand{background:var(--sand)}
+.section--ivory-2{background:var(--ivory-2)}
+.section--forest{background:var(--forest);color:var(--ivory)}
+.section-intro{color:var(--muted);margin-top:.9rem;max-width:34rem}
+.section-head{display:flex;flex-direction:column;gap:1.5rem;margin-bottom:2.5rem}
+
+/* 8. Carousel */
+.carousel-controls{display:flex;align-items:center;gap:.6rem}
+.carousel-controls[hidden]{display:none}
+.carousel-count{font-size:.95rem;margin-right:.6rem;font-variant-numeric:tabular-nums}
+.arrow{width:2.9rem;height:2.9rem;font-size:1.2rem;background:none;border:1.5px solid var(--forest);color:var(--forest);border-radius:2px;cursor:pointer;transition:background .2s,color .2s}
+.arrow:hover:not(:disabled){background:var(--forest);color:var(--ivory)}
+.arrow:disabled{opacity:.35;cursor:default}
+.carousel-track{position:relative;display:flex;gap:1.25rem;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0 calc(var(--gutter) * -1);padding:0 var(--gutter)}
+.carousel-track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 88%;scroll-snap-align:start;display:flex;flex-direction:column;gap:1.5rem}
+.slide-text h3{margin:.4rem 0 .6rem}
+.slide-text p:not(.slide-cat){color:var(--muted);margin-bottom:1rem}
+.slide-cat{font-weight:500}
+.tag{display:inline-block;font-size:.8rem;font-weight:500;padding:.15rem .55rem;border:1px solid var(--forest);color:var(--forest);border-radius:2px;margin-bottom:.8rem}
+
+/* 9. Services list */
+.split{display:grid;gap:2.5rem}
+.service-list{border-top:1px solid var(--line)}
+.service-list a{display:flex;flex-direction:column;gap:.25rem;padding:1.2rem 0;border-bottom:1px solid var(--line);text-decoration:none}
+.service-list strong{font:400 1.45rem var(--serif)}
+.service-list span{color:var(--muted)}
+.service-list a:hover strong{color:var(--olive);text-decoration:underline;text-underline-offset:.2em}
+
+/* 10. Why us */
+.why-grid{display:grid;gap:0;margin-top:2.5rem;border-top:1px solid var(--line)}
+.why-grid>div{padding:1.4rem 0;border-bottom:1px solid var(--line)}
+.why-grid h3{margin-bottom:.4rem}
+.why-grid p{color:var(--muted)}
+
+/* 11. Process */
+.steps{display:grid;gap:2rem;margin-top:2.5rem}
+.steps li{border-top:1px solid rgba(247,243,234,.3);padding-top:1.1rem}
+.step-num{display:block;font:italic 400 2.6rem/1 var(--serif);color:var(--sage);margin-bottom:.8rem}
+.steps h3{margin-bottom:.4rem}
+.steps p{color:var(--sand)}
+
+/* 12. Final call to action */
+.final-cta .btn-row{align-items:flex-start}
+.final-cta h2{max-width:36rem}
+
+/* 13. Footer */
+.site-footer{background:var(--forest);color:var(--ivory);padding-top:3.5rem}
+.site-footer a{text-decoration:none}
+.site-footer .wordmark{color:var(--ivory)}
+.site-footer a:not(.wordmark):hover{text-decoration:underline}
+.footer-grid{display:grid;gap:2rem}
+.footer-tag{margin-top:1rem;color:var(--sand);max-width:20rem}
+.footer-grid li{padding:.2rem 0}
+.footer-base{margin-top:2.5rem;padding-top:1.2rem;padding-bottom:1.5rem;border-top:1px solid rgba(247,243,234,.25);font-size:.9rem;color:var(--sand)}
+
+/* 14. One orchestrated moment: the hero previews rise in once on page load */
+@media (prefers-reduced-motion:no-preference){
+  .hero-visual .mock{animation:rise .8s ease both}
+  .hero-visual .mock--phone{animation-delay:.25s}
+  @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* 15. Inner pages, project details, and contact form */
+.page-hero{padding:4rem 0 3rem;border-bottom:1px solid var(--line)}
+.page-hero h1{max-width:54rem}
+.page-hero .lead{max-width:42rem}
+.eyebrow{display:block;color:var(--olive);font-size:.78rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;margin-bottom:1rem}
+.content-grid{display:grid;gap:2rem}
+.content-copy{max-width:48rem}
+.content-copy p+p{margin-top:1.1rem}
+.project-list{display:grid;gap:3rem}
+.project-card{display:grid;gap:1.25rem;padding-bottom:2.5rem;border-bottom:1px solid var(--line);scroll-margin-top:2rem}
+.project-card:last-child{border-bottom:0}
+.project-card .mock{min-height:15rem}
+.project-card .mock-body{padding:1.5rem}
+.project-card .m-hero{min-height:11rem}
+.project-meta{display:flex;flex-wrap:wrap;gap:.6rem 1rem;align-items:center;margin-bottom:.7rem}
+.project-meta .slide-cat{font-size:.9rem}
+.project-card h2{font-size:2rem;margin-bottom:.65rem}
+.project-card p{color:var(--muted);max-width:42rem}
+.project-card .tag{margin:0}
+.detail-list{display:grid;gap:.65rem;margin-top:1.1rem}
+.detail-list li{padding-left:1.2rem;position:relative;color:var(--muted)}
+.detail-list li::before{content:"—";position:absolute;left:0;color:var(--olive)}
+.service-detail{display:grid;gap:.6rem;padding:1.7rem 0;border-top:1px solid var(--line);scroll-margin-top:2rem}
+.service-detail h2{font-size:1.8rem}
+.service-detail p{max-width:48rem;color:var(--muted)}
+.service-detail .service-fit{font-size:.92rem;color:var(--olive);margin-top:.25rem}
+.about-layout{display:grid;gap:2.5rem;align-items:start}
+.about-note{background:var(--ivory-2);padding:1.5rem;border-left:3px solid var(--olive)}
+.about-note p+p{margin-top:.8rem}
+.contact-layout{display:grid;gap:3rem}
+.contact-form{display:grid;gap:1rem;max-width:42rem}
+.form-field{display:grid;gap:.4rem}
+.form-field label{font-weight:500;font-size:.95rem}
+.form-field input,.form-field select,.form-field textarea{width:100%;font:inherit;color:var(--charcoal);background:#fffdf8;border:1px solid rgba(35,35,33,.35);border-radius:2px;padding:.8rem .9rem}
+.form-field textarea{min-height:9rem;resize:vertical}
+.form-help{font-size:.88rem;color:var(--muted)}
+.form-status{padding:.8rem;background:var(--ivory-2);border-left:3px solid var(--olive);font-size:.92rem}
+.contact-details{padding-top:1.5rem;border-top:1px solid var(--line)}
+.contact-details a{color:var(--forest)}

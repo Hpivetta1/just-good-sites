@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Just Good Sites | Web Design for Local &amp; Independent Businesses</title>
+  <meta name="description" content="Just Good Sites is a small, independent web design studio. Fast and clean websites for local &amp; independent businesses.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Just Good Sites">
+  <meta property="og:title" content="Just Good Sites | Web Design for Local &amp; Independent Businesses">
+  <meta property="og:description" content="Fast and clean websites for local &amp; independent businesses.">
+  <!-- TODO: add <meta property="og:image"> once you have a 1200x630 share image -->
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+  <script>document.documentElement.classList.add('js')</script>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- HEADER (same on every page) -->
+<header class="site-header" id="top">
+  <div class="container header-inner">
+    <a class="wordmark" href="index.html" aria-label="Just Good Sites, home">Just <i>Good</i> Sites</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="work.html">Work</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <a class="btn btn--primary nav-cta" href="contact.html">Let&rsquo;s Talk</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <h1>Fast and clean websites for local &amp; independent businesses.</h1>
+      <p class="lead">Thoughtful design, plain-English communication, and a straightforward process, from the first conversation to launch day.</p>
+      <div class="btn-row">
+        <a class="btn btn--primary" href="contact.html">Start a Project</a>
+        <a class="btn btn--ghost" href="work.html">See the Work</a>
+      </div>
+    </div>
+
+    <div class="hero-visual" aria-hidden="true">
+      <div class="mock" style="--m-bg:#F3E9DA;--m-ink:#2E211A;--m-accent:#8A4B2A">
+        <div class="mock-bar"><span></span><span></span><span></span><em>cornertablecoffee.example</em></div>
+        <div class="mock-body">
+          <div class="m-nav"><b>Corner Table</b><span>Menu</span><span>Visit</span></div>
+          <div class="m-hero">
+            <div><h3>Fresh coffee and pastries for slow mornings.</h3><p>Menu, hours, and directions in one place.</p><span class="m-btn">See the menu</span></div>
+            <div class="m-photo">Photo placeholder:<br>caf&eacute; interior</div>
+          </div>
+        </div>
+      </div>
+      <div class="mock mock--phone" style="--m-bg:#EAF0F4;--m-ink:#12263A;--m-accent:#1F5F8B">
+        <div class="mock-body">
+          <div class="m-nav"><b>Northline</b></div>
+          <div class="m-hero"><div><h3>Plumbing repairs, handled right.</h3><span class="m-btn">Request a visit</span></div></div>
+        </div>
+      </div>
+      <p class="hero-note">Concept projects</p>
+    </div>
+  </div>
+</section>
+
+<!-- SELECTED WORK -->
+<section class="section section--sand" id="work" aria-labelledby="work-title">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <h2 id="work-title">Selected work</h2>
+        <p class="section-intro">Three concept projects showing how we approach different kinds of businesses. They are not real client sites.</p>
+      </div>
+      <div class="carousel-controls" data-controls hidden>
+        <span class="carousel-count" data-count aria-live="polite">1 / 3</span>
+        <button class="arrow" type="button" data-prev aria-label="Previous project">&larr;</button>
+        <button class="arrow" type="button" data-next aria-label="Next project">&rarr;</button>
+      </div>
+    </div>
+
+    <div class="carousel" data-carousel role="region" aria-roledescription="carousel" aria-label="Selected concept projects">
+      <!-- To add a project: copy one <article class="slide"> block, paste it after the last one, and edit the text. -->
+      <div class="carousel-track" tabindex="0" aria-label="Projects. Use the left and right arrow keys to move between them.">
+
+        <article class="slide" role="group" aria-roledescription="slide" aria-label="1 of 3">
+          <div class="mock" style="--m-bg:#EAF0F4;--m-ink:#12263A;--m-accent:#1F5F8B" role="img" aria-label="Preview of the Northline Plumbing concept website">
+            <div class="mock-bar"><span></span><span></span><span></span><em>northlineplumbing.example</em></div>
+            <div class="mock-body">
+              <div class="m-nav"><b>Northline Plumbing</b><span>Services</span><span>Contact</span></div>
+              <div class="m-hero">
+                <div><h3>Plumbing repairs, handled right.</h3><p>Describe the problem and request a visit.</p><span class="m-btn">Request a visit</span></div>
+                <div class="m-photo">Photo placeholder:<br>plumber at work</div>
+              </div>
+            </div>
+          </div>
+          <div class="slide-text">
+            <span class="tag">Concept Project</span>
+            <p class="slide-cat">Home services</p>
+            <h3>Northline Plumbing</h3>
+            <p>A clear, trustworthy site for a local plumber, built so a homeowner can request a visit in a few taps.</p>
+            <a class="text-link" href="work.html#northline">View project</a>
+          </div>
+        </article>
+
+        <article class="slide" role="group" aria-roledescription="slide" aria-label="2 of 3">
+          <div class="mock" style="--m-bg:#F3E9DA;--m-ink:#2E211A;--m-accent:#8A4B2A" role="img" aria-label="Preview of the Corner Table Coffee concept website">
+            <div class="mock-bar"><span></span><span></span><span></span><em>cornertablecoffee.example</em></div>
+            <div class="mock-body">
+              <div class="m-nav"><b>Corner Table</b><span>Menu</span><span>Visit</span></div>
+              <div class="m-hero">
+                <div><h3>Fresh coffee and pastries for slow mornings.</h3><p>Menu, hours, and directions in one place.</p><span class="m-btn">See the menu</span></div>
+                <div class="m-photo">Photo placeholder:<br>caf&eacute; interior</div>
+              </div>
+            </div>
+          </div>
+          <div class="slide-text">
+            <span class="tag">Concept Project</span>
+            <p class="slide-cat">Hospitality</p>
+            <h3>Corner Table Coffee</h3>
+            <p>A warm, menu-first site for a neighborhood caf&eacute;, with hours and directions easy to find.</p>
+            <a class="text-link" href="work.html#corner-table">View project</a>
+          </div>
+        </article>
+
+        <article class="slide" role="group" aria-roledescription="slide" aria-label="3 of 3">
+          <div class="mock" style="--m-bg:#EEF0E4;--m-ink:#23341F;--m-accent:#5B7A2F" role="img" aria-label="Preview of the Fieldstone Landscaping concept website">
+            <div class="mock-bar"><span></span><span></span><span></span><em>fieldstonelandscaping.example</em></div>
+            <div class="mock-body">
+              <div class="m-nav"><b>Fieldstone</b><span>Projects</span><span>Estimate</span></div>
+              <div class="m-hero">
+                <div><h3>Outdoor spaces, planned and maintained.</h3><p>See the work and ask for an estimate.</p><span class="m-btn">Request an estimate</span></div>
+                <div class="m-photo">Photo placeholder:<br>finished garden</div>
+              </div>
+            </div>
+          </div>
+          <div class="slide-text">
+            <span class="tag">Concept Project</span>
+            <p class="slide-cat">Outdoor services</p>
+            <h3>Fieldstone Landscaping</h3>
+            <p>A photo-led site that shows the work and makes asking for an estimate simple.</p>
+            <a class="text-link" href="work.html#fieldstone">View project</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES OVERVIEW -->
+<section class="section" aria-labelledby="services-title">
+  <div class="container split">
+    <div>
+      <h2 id="services-title">What we do</h2>
+      <p class="section-intro">Six services, each described plainly. Start with one or combine them.</p>
+      <a class="text-link" href="services.html">All services</a>
+    </div>
+    <ul class="service-list">
+      <li><a href="services.html#custom-design"><strong>Custom Website Design</strong><span>A site built around your business, your customers, and your goals.</span></a></li>
+      <li><a href="services.html#landing-pages"><strong>Landing Pages</strong><span>One focused page for a single offer, service, or campaign.</span></a></li>
+      <li><a href="services.html#redesign"><strong>Website Redesign</strong><span>A fresh look, clearer structure, and a better mobile experience for an outdated site.</span></a></li>
+      <li><a href="services.html#local-seo"><strong>Local SEO Foundations</strong><span>Page titles, descriptions, headings, and local details set up properly.</span></a></li>
+      <li><a href="services.html#lead-generation"><strong>Contact &amp; Lead Generation</strong><span>Forms, email and phone links, and clear calls to action.</span></a></li>
+      <li><a href="services.html#maintenance"><strong>Website Maintenance</strong><span>Optional ongoing updates and small improvements, based on an agreed scope.</span></a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- WHY WORK WITH US -->
+<section class="section section--ivory-2" aria-labelledby="why-title">
+  <div class="container">
+    <h2 id="why-title">Why work with Just Good Sites</h2>
+    <div class="why-grid">
+      <div><h3>Thoughtful design</h3><p>Every layout choice has a reason, and the result fits your business instead of a template.</p></div>
+      <div><h3>Fast-loading sites</h3><p>Lightweight code and optimized images, so pages open quickly.</p></div>
+      <div><h3>Mobile first</h3><p>We design for phones first, then scale up to larger screens.</p></div>
+      <div><h3>Clear communication</h3><p>Plain English, no jargon, and straight answers.</p></div>
+      <div><h3>Personal attention</h3><p>You work directly with the studio, not through a chain of handoffs.</p></div>
+      <div><h3>A simple process</h3><p>Four steps, from the first conversation to launch.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="section section--forest" aria-labelledby="process-title">
+  <div class="container">
+    <h2 id="process-title">How it works</h2>
+    <ol class="steps">
+      <li><span class="step-num">1</span><h3>Discovery</h3><p>We learn about your business and what you want the site to do.</p></li>
+      <li><span class="step-num">2</span><h3>Planning</h3><p>We define the structure, content, and direction.</p></li>
+      <li><span class="step-num">3</span><h3>Design &amp; Build</h3><p>We design and develop your website.</p></li>
+      <li><span class="step-num">4</span><h3>Launch</h3><p>We review, test, and publish the site.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="section final-cta" aria-labelledby="cta-title">
+  <div class="container">
+    <h2 id="cta-title">Have a project in mind? Let&rsquo;s make it happen.</h2>
+    <div class="btn-row">
+      <a class="btn btn--primary" href="contact.html">Start a Project</a>
+      <a class="text-link" href="mailto:hbiffepivetta@gmail.com">hbiffepivetta@gmail.com</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER (same on every page) -->
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="wordmark" href="index.html" aria-label="Just Good Sites, home">Just <i>Good</i> Sites</a>
+      <p class="footer-tag">Fast and clean websites for local &amp; independent businesses.</p>
+    </div>
+    <nav aria-label="Footer">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="work.html">Work</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <p><a href="mailto:hbiffepivetta@gmail.com">hbiffepivetta@gmail.com</a></p>
+  </div>
+  <div class="container footer-base">&copy; 2026 Just Good Sites</div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/carousel.js"></script>
+</body>
+</html>
